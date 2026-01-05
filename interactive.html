@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Interactive Website</title>
+</head>
+<body>
+
+    <h1 id="heading">Welcome to My Website</h1>
+    <p id="text">Click the button to interact</p>
+
+    <button onclick="changeText()">Click Me</button>
+
+    <script>
+        function changeText() {
+            document.getElementById("heading").innerHTML = "Hello User!";
+            document.getElementById("text").innerHTML = "You clicked the button 🎉";
+            document.body.style.backgroundColor = "lightblue";
+        }
+    </script>
+
+</body>
+</html>
